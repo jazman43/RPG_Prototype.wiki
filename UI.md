@@ -19,5 +19,6 @@ this is the first workings of the character creator i haven't got the character 
 moving on to Load game where in here we can cycle though each save and the character you where using is shown with the save name above them having set in the pub i feel is the prefect place.
 ![Screenshot (126)](https://github.com/jazman43/RPG_Prototype/assets/97641865/deecb526-2a99-44b1-87a4-94bb953c4143)
 ***
+### In Game
 the Hud with a compass at the top to show where near by locations of interest is, below that we have the current NPC info display, with player health and magic at the bottom with the exp bar and abilities to the right keeping the center clear so the player can enjoy the environment.
 ![Untitled-2](https://github.com/jazman43/RPG_Prototype/assets/97641865/69dc21dd-ffcb-485d-b2c6-52245961f006)
