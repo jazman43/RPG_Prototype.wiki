@@ -17,3 +17,8 @@
      - POLYGON - Pirate Pack https://syntystore.com/products/polygon-pirate-pack
      - POLYGON - Fantasy Characters Pack https://syntystore.com/products/polygon-fantasy-characters-pack
      - POLYGON - Icons Pack https://syntystore.com/products/polygon-icons-pack
+     - POLYGON - Modular Fantasy Hero Characters: https://syntystore.com/products/polygon-modular-fantasy-hero-characters
+
+
+
+- Itch.io link to playable version.   https://jazman12.itch.io/unnamed-rpg/download/_koFXWeRNnFHkrr3zmV8Bp48_OwNNsx4KxxOHv0Q
