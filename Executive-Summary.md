@@ -22,4 +22,4 @@ a fun classic RPG with a little comedy in the dialog Quests and lots of Adventur
 ---
 
 # Target Audience
-For those who enjoyed the RPG Greats of the early 2000's to the late 2010's.
+For those who enjoyed the RPG Greats of the early 2000's to the late 2010's. or for those who loves a little open world adventure. with ways to be accessible to all players with hard to beat challengers for the experienced players and casual quests for the beginner players. 
